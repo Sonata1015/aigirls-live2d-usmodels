@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": {
+    "zh-CN": "AI 娘 · 美国模型",
+    "en": "AI Girls · US Models"
+  },
+  "description": "GPT、Claude、Gemini、Grok · 九向动态立绘",
+  "license": "Per character · See LICENSE.md",
+  "characters": [
+    {
+      "id": "astra",
+      "pack": "characters/astra/pack.json"
+    },
+    {
+      "id": "claude",
+      "pack": "characters/claude/pack.json"
+    },
+    {
+      "id": "gemini",
+      "pack": "characters/gemini/pack.json"
+    },
+    {
+      "id": "grok",
+      "pack": "characters/grok/pack.json"
+    }
+  ],
+  "author": "Sonata1015"
+}

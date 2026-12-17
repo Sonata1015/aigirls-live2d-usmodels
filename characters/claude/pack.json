@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "id": "claude",
+  "order": 101,
+  "accent": "#C0602F",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.125,
+      "offsetY": 6
+    },
+    "collarTop": 0.31640625,
+    "lashBend": true,
+    "eyeGaze": {
+      "irisX": 6.4,
+      "irisUpY": 2.8,
+      "irisDownY": 3.9,
+      "pupilX": 6.4,
+      "pupilUpY": 2.8,
+      "pupilDownY": 3.9,
+      "highlightMainX": 6.8,
+      "highlightMainY": 3.4,
+      "highlightSubX": 6.2,
+      "highlightSubY": 3.1
+    }
+  },
+  "license": "Non-commercial · See LICENSE.md",
+  "expressions": [
+    {
+      "id": "signature",
+      "name": "Tender",
+      "nameZh": "慈爱",
+      "description": "柔和地垂下眼睑，嘴角轻扬。",
+      "accent": "#C0602F",
+      "params": {
+        "ParamEyeLOpen": 0.89,
+        "ParamEyeROpen": 0.89,
+        "ParamBrowLAngle": 0.06,
+        "ParamBrowRAngle": 0.06,
+        "ParamBrowLY": -0.04,
+        "ParamBrowRY": -0.04,
+        "ParamMouthForm": 0.35,
+        "ParamCheek": 0.21,
+        "ParamMouthOpenY": 0.16,
+        "ParamEyeStarry": 0
+      }
+    },
+    {
+      "id": "listen",
+      "name": "Eyes closed",
+      "nameZh": "保持闭眼",
+      "accent": "#C0602F",
+      "description": "闭目静听，可检查侧脸和低头时的眼线。",
+      "params": {
+        "ParamEyeLOpen": 0,
+        "ParamEyeROpen": 0,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamBrowLY": -0.07,
+        "ParamBrowRY": -0.07,
+        "ParamMouthForm": 0.02,
+        "ParamCheek": 0.12
+      }
+    }
+  ],
+  "i18n": {
+    "zh-CN": {
+      "name": "Claude 娘",
+      "studioTitle": "Claude 娘 Studio",
+      "tagline": "晨光圣女",
+      "featureHint": "向日葵发饰、橘色长发与披肩",
+      "keywords": "Claude Claude 娘 晨光圣女 向日葵发饰、橘色长发与披肩"
+    },
+    "zh-TW": {
+      "name": "Claude 娘",
+      "studioTitle": "Claude 娘 Studio",
+      "tagline": "晨光聖女",
+      "featureHint": "向日葵髮飾、橘色長髮與披肩",
+      "keywords": "Claude Claude 娘 晨光聖女 向日葵髮飾、橘色長髮與披肩"
+    },
+    "en": {
+      "name": "Claude",
+      "studioTitle": "Claude Studio",
+      "tagline": "Saint of dawn",
+      "featureHint": "sunflower, long hair and cape",
+      "keywords": "Claude Claude Saint of dawn sunflower, long hair and cape"
+    },
+    "ja": {
+      "name": "Claude ちゃん",
+      "studioTitle": "Claude ちゃん Studio",
+      "tagline": "暁の聖女",
+      "featureHint": "ヒマワリの髪飾りとケープ",
+      "keywords": "Claude Claude ちゃん 暁の聖女 ヒマワリの髪飾りとケープ"
+    },
+    "ko": {
+      "name": "Claude",
+      "studioTitle": "Claude Studio",
+      "tagline": "여명의 성녀",
+      "featureHint": "해바라기 머리핀과 망토",
+      "keywords": "Claude Claude 여명의 성녀 해바라기 머리핀과 망토"
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "id": "gemini",
+  "order": 102,
+  "accent": "#8B57C8",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.125,
+      "offsetY": 6
+    },
+    "collarTop": 0.296875,
+    "lashBend": true,
+    "eyeGaze": {
+      "irisX": 6.4,
+      "irisUpY": 2.8,
+      "irisDownY": 3.9,
+      "pupilX": 6.4,
+      "pupilUpY": 2.8,
+      "pupilDownY": 3.9,
+      "highlightMainX": 6.8,
+      "highlightMainY": 3.4,
+      "highlightSubX": 6.2,
+      "highlightSubY": 3.1
+    }
+  },
+  "license": "Non-commercial · See LICENSE.md",
+  "expressions": [
+    {
+      "id": "signature",
+      "name": "Upbeat",
+      "nameZh": "雀跃",
+      "description": "眼睛闪亮，张嘴露出小虎牙。",
+      "accent": "#8B57C8",
+      "params": {
+        "ParamEyeLOpen": 1.06,
+        "ParamEyeROpen": 1.06,
+        "ParamBrowLAngle": 0.15,
+        "ParamBrowRAngle": 0.15,
+        "ParamBrowLY": 0.11,
+        "ParamBrowRY": 0.11,
+        "ParamMouthForm": 0.84,
+        "ParamCheek": 0.33,
+        "ParamMouthOpenY": 0.5,
+        "ParamEyeStarry": 0.58
+      }
+    },
+    {
+      "id": "listen",
+      "name": "Eyes closed",
+      "nameZh": "保持闭眼",
+      "accent": "#8B57C8",
+      "description": "闭目静听，可检查侧脸和低头时的眼线。",
+      "params": {
+        "ParamEyeLOpen": 0,
+        "ParamEyeROpen": 0,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamBrowLY": -0.07,
+        "ParamBrowRY": -0.07,
+        "ParamMouthForm": 0.02,
+        "ParamCheek": 0.12
+      }
+    }
+  ],
+  "i18n": {
+    "zh-CN": {
+      "name": "Gemini 娘",
+      "studioTitle": "Gemini 娘 Studio",
+      "tagline": "双星猫娘",
+      "featureHint": "猫耳、渐变尾巴与星坠",
+      "keywords": "Gemini Gemini 娘 双星猫娘 猫耳、渐变尾巴与星坠"
+    },
+    "zh-TW": {
+      "name": "Gemini 娘",
+      "studioTitle": "Gemini 娘 Studio",
+      "tagline": "雙星貓娘",
+      "featureHint": "貓耳、漸層尾巴與星墜",
+      "keywords": "Gemini Gemini 娘 雙星貓娘 貓耳、漸層尾巴與星墜"
+    },
+    "en": {
+      "name": "Gemini",
+      "studioTitle": "Gemini Studio",
+      "tagline": "Twin-star cat",
+      "featureHint": "cat ears, tail and stars",
+      "keywords": "Gemini Gemini Twin-star cat cat ears, tail and stars"
+    },
+    "ja": {
+      "name": "Gemini ちゃん",
+      "studioTitle": "Gemini ちゃん Studio",
+      "tagline": "双星の猫娘",
+      "featureHint": "猫耳としっぽ、星飾り",
+      "keywords": "Gemini Gemini ちゃん 双星の猫娘 猫耳としっぽ、星飾り"
+    },
+    "ko": {
+      "name": "Gemini",
+      "studioTitle": "Gemini Studio",
+      "tagline": "쌍둥이별 고양이",
+      "featureHint": "고양이 귀와 꼬리, 별 장식",
+      "keywords": "Gemini Gemini 쌍둥이별 고양이 고양이 귀와 꼬리, 별 장식"
+    }
+  }
+}

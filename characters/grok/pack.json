@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "id": "grok",
+  "order": 103,
+  "accent": "#9F445C",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.125,
+      "offsetY": 6
+    },
+    "collarTop": 0.2974537037037037,
+    "lashBend": true,
+    "eyeGaze": {
+      "irisX": 6.4,
+      "irisUpY": 2.8,
+      "irisDownY": 3.9,
+      "pupilX": 6.4,
+      "pupilUpY": 2.8,
+      "pupilDownY": 3.9,
+      "highlightMainX": 6.8,
+      "highlightMainY": 3.4,
+      "highlightSubX": 6.2,
+      "highlightSubY": 3.1
+    }
+  },
+  "license": "Non-commercial · See LICENSE.md",
+  "expressions": [
+    {
+      "id": "signature",
+      "name": "Mischief",
+      "nameZh": "狡黠",
+      "description": "微眯双眼，挑起一侧嘴角露出小虎牙。",
+      "accent": "#9F445C",
+      "params": {
+        "ParamEyeLOpen": 0.84,
+        "ParamEyeROpen": 0.84,
+        "ParamBrowLAngle": -0.25,
+        "ParamBrowRAngle": -0.25,
+        "ParamBrowLY": 0.23,
+        "ParamBrowRY": -0.04,
+        "ParamMouthForm": 0.69,
+        "ParamCheek": 0.19,
+        "ParamMouthOpenY": 0.24,
+        "ParamEyeStarry": 0.05,
+        "ParamMouthX": 0.32
+      }
+    },
+    {
+      "id": "listen",
+      "name": "Eyes closed",
+      "nameZh": "保持闭眼",
+      "accent": "#9F445C",
+      "description": "闭目静听，可检查侧脸和低头时的眼线。",
+      "params": {
+        "ParamEyeLOpen": 0,
+        "ParamEyeROpen": 0,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamBrowLY": -0.07,
+        "ParamBrowRY": -0.07,
+        "ParamMouthForm": 0.02,
+        "ParamCheek": 0.12
+      }
+    }
+  ],
+  "i18n": {
+    "zh-CN": {
+      "name": "Grok 娘",
+      "studioTitle": "Grok 娘 Studio",
+      "tagline": "金发小恶魔",
+      "featureHint": "金色双马尾、小翅膀与裙摆",
+      "keywords": "Grok Grok 娘 金发小恶魔 金色双马尾、小翅膀与裙摆"
+    },
+    "zh-TW": {
+      "name": "Grok 娘",
+      "studioTitle": "Grok 娘 Studio",
+      "tagline": "金髮小惡魔",
+      "featureHint": "金色雙馬尾、小翅膀與裙襬",
+      "keywords": "Grok Grok 娘 金髮小惡魔 金色雙馬尾、小翅膀與裙襬"
+    },
+    "en": {
+      "name": "Grok",
+      "studioTitle": "Grok Studio",
+      "tagline": "Golden imp",
+      "featureHint": "twin tails, wings and skirt",
+      "keywords": "Grok Grok Golden imp twin tails, wings and skirt"
+    },
+    "ja": {
+      "name": "Grok ちゃん",
+      "studioTitle": "Grok ちゃん Studio",
+      "tagline": "金髪の小悪魔",
+      "featureHint": "ツインテールと小さな翼",
+      "keywords": "Grok Grok ちゃん 金髪の小悪魔 ツインテールと小さな翼"
+    },
+    "ko": {
+      "name": "Grok",
+      "studioTitle": "Grok Studio",
+      "tagline": "금발의 꼬마 악마",
+      "featureHint": "양 갈래 머리와 날개",
+      "keywords": "Grok Grok 금발의 꼬마 악마 양 갈래 머리와 날개"
+    }
+  }
+}
